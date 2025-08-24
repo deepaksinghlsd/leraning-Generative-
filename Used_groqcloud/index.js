@@ -1,0 +1,1 @@
+console.log("learing generative ai with javascript");
